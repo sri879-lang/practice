@@ -1,0 +1,6 @@
+body{
+    font-size: 40px;
+    color: blue;
+   background-image: url(../plant.jpg);
+   background-size: cover; 
+}
